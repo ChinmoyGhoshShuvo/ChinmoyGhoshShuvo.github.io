@@ -6,7 +6,6 @@ Your website is just a few files:
 |---|---|
 | `index.html` | All the words on the page, and which images go where |
 | `style.css` | The look (colours, fonts, layout). You rarely need to touch this. |
-| `Chinmoy_Ghosh_CV.pdf` | The CV people download |
 | `images/` | The pictures and the two short videos |
 | `.nojekyll` | An empty file that tells GitHub to show the files as they are. Leave it alone. |
 
@@ -99,13 +98,9 @@ For a new project:
 - in the button line, use `href="economic-zones-report.pdf"` and change the button text to `View report (PDF)`.
 - Keep the PDF small if you can (ideally under 10 MB); GitHub refuses single files over 25 MB when uploaded in the browser.
 
-## 4. Replace the CV
+## 4. CV
 
-1. Name your new CV file exactly **`Chinmoy_Ghosh_CV.pdf`**.
-2. Upload it to the **top level** of the repository (not inside `images`). GitHub replaces the old one.
-3. Commit. The "Download CV" buttons don't need any change.
-
-Note: your CV contains your phone number and home address. The website page itself never shows them, but anyone who downloads `Chinmoy_Ghosh_CV.pdf` can see them. If you'd prefer not to share those publicly, upload a version without them.
+The website no longer offers a CV download. The CV is sent directly to employers instead. If you ever want a download button again, upload a PDF to the top level of the repository and link to it with a button, as in section 3.
 
 ## 5. Upload changes you made on your computer
 

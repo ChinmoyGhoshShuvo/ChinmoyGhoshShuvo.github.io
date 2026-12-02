@@ -96,7 +96,6 @@ figcaption, .source-note__label, .colophon dt, .colophon__note,
 }
 .site-nav a:hover { color: var(--accent-dark); }
 .nav-num { color: var(--accent); margin-right: 6px; font-size: 0.75rem; }
-.nav-cv { color: var(--accent) !important; border-bottom: 1px solid var(--accent); }
 
 .menu-toggle {
   font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase;
@@ -443,7 +442,6 @@ figcaption {
 }
 .site-nav a.is-active::after, .site-nav a:hover::after { transform: scaleX(1); }
 .site-nav a.is-active { color: var(--accent-dark); }
-.nav-cv::after { display: none; }
 
 /* ---------- Hero: animated isotherms + coordinates ---------- */
 .hero { position: relative; isolation: isolate; overflow: hidden; }
